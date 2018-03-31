@@ -1,0 +1,10 @@
+## 从项目时间的角度
+
+从项目时间角度来说，使用这个框架在合适不过，如果自己单独写这些组件可能时间会比较长
+可能自己的任务是比较重的所以推荐这种快速开发的模式，当然还有其他优点，比如不用了解redux内部怎么跑的直接使用他们封装的语法来做
+
+## 从个人的角度来看
+
+我更倾向于使用rudex和saga来做这个框架，我的理解是view只是负责展示数据，当然view层会包括container components 和 pressiontaion components 状态管理交给redux 异步saga 
+我们就更清楚数据的一个流转，状态的一个监控等等，这样所有的action在一个目录 reducer在一个目录 saga在一个目录。
+这样的话无论是从理论上还是项目目录上都会有一个很清晰的项目架构数据的流转，当后面涉及到更多的人开发的时候，我们会把view层的pressiontaion components 抽出来，使用storybook来做组件的共用，当组件比较全面的时候我们会形成一套我们自级的ui 框架，就相当于antd一样，也可以做到开源。使用ant-d 就是拿别人现成的view层的pressiontaion components来做我们的项目，
